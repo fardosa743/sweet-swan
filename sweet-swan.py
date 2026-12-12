@@ -17,17 +17,13 @@ def get_positive_integer_input(question_string):
     while not user_input.isdecimal():
         if user_input.lower() in ["q", "quit", "exit"]:
             return None
-        print("Positive integers only please.")4
-
+        print("Positive integers only please.")
         user_input = input(question_string)
     return int(user_input)
 
 def powers_of_2(amount):
     """returns some number of powers of two"""
-    # build the list of powers of 2
-    p_of_2 = []
-    for x in range(1, amount + 1):
-        p_of_2.append(2**x)
+    p_of_2 = [2**x for x in range(1, amount + 1)]
     return p_of_2
 
 # loop until the user quits
